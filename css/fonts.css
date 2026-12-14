@@ -1,0 +1,6 @@
+/* Neue Haas Grotesk-style UI/art font, 5 weights */
+@font-face{font-family:NHG;font-weight:300;font-display:block;src:url(../assets/fonts/NHG-300.woff2) format("woff2")}
+@font-face{font-family:NHG;font-weight:400;font-display:block;src:url(../assets/fonts/NHG-400.woff2) format("woff2")}
+@font-face{font-family:NHG;font-weight:500;font-display:block;src:url(../assets/fonts/NHG-500.woff2) format("woff2")}
+@font-face{font-family:NHG;font-weight:700;font-display:block;src:url(../assets/fonts/NHG-700.woff2) format("woff2")}
+@font-face{font-family:NHG;font-weight:900;font-display:block;src:url(../assets/fonts/NHG-900.woff2) format("woff2")}
