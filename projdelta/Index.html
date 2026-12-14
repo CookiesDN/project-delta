@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PROJECT DELTA</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="ld"><div class="ldc"><h1>PROJECT DELTA</h1><p>STEMS · SMOKE · VIDEO</p><div class="ldt"><div id="ldb"></div></div><div class="ldn"><span>LOADING</span><span id="ldp">0%</span></div><div class="by">MADE BY ILCION</div></div></div>
+<div id="mm"><div class="mc"><h1>PROJECT DELTA</h1><p>STEMS · SMOKE · VIDEO</p><button class="mb pr" id="mbp">PLAY</button><button class="mb" id="mbs">SETTINGS</button><a class="sup" href="SUPPORT_URL" target="_blank" rel="noopener noreferrer">SUPPORT ME <img class="hr" src="assets/heart.png" alt="" draggable="false"></a><div class="by">MADE BY ILCION</div></div></div>
+<div id="vp"><div id="stw"><div id="sq"><canvas id="bg"></canvas></div></div></div>
+<div id="tb">
+<button id="pl">▶ PLAY</button><span id="tm">0:00</span><input type="range" id="sk" min="0" max="1000" value="0">
+<button class="g" id="zo">−</button><span id="zl">100%</span><button class="g" id="zi">+</button><button class="g" id="zf">FIT</button>
+<select data-k="ar"><option>16:9<option>9:16<option>1:1<option>4:3<option>3:4<option value="custom">Custom…</select>
+<span id="cu" hidden><input type="number" data-k="cw" min="1"> : <input type="number" data-k="ch" min="1"></span>
+<button class="g" id="edb">EDIT</button><button class="g" id="adb">+ ADD</button><button class="g" id="lyb">LAYERS</button><button class="g" id="rn">MP4</button><button class="g" id="gr" title="Settings" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button><button class="g" id="mnb">MENU</button></div>
+<div id="addm" hidden><button class="g" id="at">TEXT</button><button class="g" id="ai2">IMAGE</button><button class="g" id="ag">GROUP</button></div>
+<div class="win" id="set" hidden>
+<div class="sh"><h3>SETTINGS</h3><button class="g" id="scl">CLOSE ✕</button></div>
+<h3>FONT</h3><select data-k="font" id="fs"></select><button class="g" id="fu">UPLOAD FONT FILE</button><input type="file" id="ff" accept=".ttf,.otf,.woff,.woff2" hidden>
+<h3>INTERFACE THEME</h3><div class="pre" id="pre"></div><div class="cl" id="cl"></div>
+<input type="text" id="pt" placeholder="or paste 6 hex colors, then press Enter" style="margin-top:.7em">
+<h3>SAVE THIS THEME</h3><div style="display:flex;gap:.5em"><input type="text" id="pnm" placeholder="theme name" style="margin:0"><button class="g" id="ps">SAVE</button></div>
+<h3>MY THEMES</h3><div id="mp"></div><button class="g" id="pi">IMPORT THEME</button><button class="g" id="pe">EXPORT CURRENT</button><input type="file" id="pf" accept=".json,.txt,.hex,.csv,text/plain,application/json" multiple hidden>
+<h3>ARTWORK COLORS</h3>
+<label class="sl"><span>STAGE BG</span><input type="color" data-k="bg"></label><label class="sl"><span>GLYPHS</span><input type="color" data-k="dc"></label>
+<label class="sl"><span>BG IMAGE</span><button class="g" id="bfb" style="margin:0">CHOOSE</button><button class="g" id="bc" style="margin:0">CLEAR</button></label><input type="file" id="bf" accept="image/*" hidden>
+<h3>GLYPH SMOKE</h3>
+<label class="sl"><span>PATTERN</span><input type="checkbox" data-k="dots"></label>
+<label class="sl"><span>GLYPH SET</span><input type="text" data-k="dg"></label>
+<label class="sl"><span>SIZE</span><input type="range" data-k="gsize" min=".6" max="2.5" step=".05"></label>
+<label class="sl"><span>MODE</span><select data-k="gmode"><option value="diag">Diagonal<option value="radial">Radial<option value="corners">Corners<option value="bottom">Rise from bottom<option value="column">Center column<option value="edges">Edges (frame)<option value="full">Full screen</select></label>
+<label class="sl"><span>FLOW SPEED</span><input type="range" data-k="gspd" min="0" max="3" step=".05"></label>
+<label class="sl"><span>LOOP (S)</span><input type="range" data-k="gloop" min="3" max="24" step="1"></label>
+<label class="sl"><span>OVER BG IMG</span><input type="checkbox" data-k="gtop"></label>
+<h3>DRUM REACTIVITY</h3>
+<label class="sl"><span>SENSITIVITY</span><input type="range" data-k="sens" min="0" max="1" step=".01"></label>
+<label class="sl"><span>RELEASE</span><input type="range" data-k="rel" min=".7" max=".99" step=".01"></label>
+<label class="sl"><span>DOTS PULSE</span><input type="range" data-k="dpulse" min="0" max="2" step=".05"></label>
+<div class="n">THE LOUDER THE LOW END OF THE STEM, THE FASTER THE SMOKE MOVES.</div>
+<h3>AUDIO</h3><button class="g" id="lm">LOAD MUSIC</button><button class="g" id="ls">LOAD STEM</button><button class="g" id="rc">CLEAR STEM</button>
+<input type="file" id="af" accept="audio/*,video/*,.mp3,.wav,.m4a,.ogg,.flac" hidden><input type="file" id="rf" accept="audio/*,video/*,.mp3,.wav,.m4a,.ogg,.flac" hidden>
+<div class="n" id="sl">REACTION: FULL MIX</div><label class="sl"><span>DEMO SIGNAL</span><input type="checkbox" data-k="demo"></label>
+<label class="sl"><span>UI SOUNDS</span><input type="checkbox" data-k="sfx"></label>
+<label class="sl"><span>SFX VOLUME</span><input type="range" data-k="sfxv" min="0" max="1" step=".05"></label>
+<h3>MORE</h3><button class="g" id="rs">RESET ALL</button><button class="g" id="smm">MAIN MENU</button><a class="sup" href="SUPPORT_URL" target="_blank" rel="noopener noreferrer">SUPPORT ME <img class="hr" src="assets/heart.png" alt="" draggable="false"></a></div>
+<div class="win" id="lw" hidden><div class="sh"><h3>LAYERS</h3><button class="g" id="lcl">CLOSE ✕</button></div>
+<div id="ol" style="margin:10px 0"></div><button class="g" id="lat">+ TEXT</button><button class="g" id="lai">+ IMAGE</button><button class="g" id="lag">+ GROUP</button><button class="g" id="fw">UP</button><button class="g" id="bk">DOWN</button><button class="g" id="dl">DELETE</button>
+<input type="file" id="ai" hidden accept="image/*"><div id="le"></div>
+<div class="n">DRAG LAYERS ONTO A FOLDER. A FOLDER'S COLOR RECOLORS EVERY TEXT INSIDE IT. USE **BOLD** IN TEXT. TURN ON EDIT TO MOVE / RESIZE ON THE STAGE.</div></div>
+<div id="rd" hidden><div class="dlg"><h3>RENDER TO VIDEO</h3>
+<label>RESOLUTION · WIDTH (HEIGHT FOLLOWS THE ASPECT RATIO)</label><select id="rres"><option value="1080">1080 px wide<option value="1920">1920 px wide<option value="custom">Custom width…</select><input type="number" id="rcr" min="256" max="4096" step="2" placeholder="width in px, e.g. 1440" hidden>
+<label>FRAME RATE</label><select id="rfps"><option value="24">24 fps<option value="30" selected>30 fps<option value="60">60 fps<option value="120">120 fps<option value="custom">Custom…</select><input type="number" id="rcf" min="1" max="240" placeholder="fps, e.g. 48" hidden>
+<div id="rsum"></div><div class="rb"><button id="rgo">CONFIRM&amp;START</button><button id="rno" class="g">CANCEL</button></div></div></div>
+<div id="ov" hidden><span id="ovt"></span><button id="ovs">STOP&amp;SAVE</button><button id="ovc" class="g">CANCEL</button></div>
+<div id="fl"></div>
+<script src="js/sfx-data.js"></script>
+<script src="js/app.js"></script></body></html>
