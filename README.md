@@ -1,4 +1,4 @@
-# PROJECT DELTA
+# PROJECT DELTA (Under development)
 
 A browser-based audio visualizer: load a track (and optionally a drum/bass stem), and glyph smoke flows and pulses with the low end. Add and style your own text and image layers, then render the result to video.
 
