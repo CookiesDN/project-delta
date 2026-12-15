@@ -2,7 +2,8 @@
 
 A browser-based audio visualizer: load a track (and optionally a drum/bass stem), and glyph smoke flows and pulses with the low end. Add and style your own text and image layers, then render the result to video.
 
-Made by ILCION.
+**Made by ilcion** · [Support me ♥](https://cookiesdn.mystrikingly.com/)
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/82752d15-95af-432c-b639-b9fb18cb6afd" />
 
 ## Run it
 
