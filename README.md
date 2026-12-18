@@ -79,9 +79,6 @@ Layers under 10% opacity are clicked through on the stage when a more solid laye
 
 You can also drag an audio file onto the page. File names containing `stem`, `drum`, `kick`, `snare`, `bass` or `react` load as the reaction stem.
 
-## Setup note
-
-The two SUPPORT ME buttons in `index.html` link to the support page (`https://cookiesdn.mystrikingly.com/`). Change the `href` on both to use a different link.
 
 ## Sound effects
 
